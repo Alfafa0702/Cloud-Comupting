@@ -2,8 +2,8 @@ import requests
 import json
 
 # Local and remote URLs
-url_local = 'http://localhost:8080/2015-03-31/functions/function/invocations'
-url_lambda = "https://<your_api_id>.execute-api.us-east-1.amazonaws.com/default/<your_lambda_function>"
+url_local = 'http://localhost:9000/2015-03-31/functions/function/invocations'
+url_lambda = "https://b7w9zyby4l.execute-api.us-east-1.amazonaws.com/test-lambda"
 
 # Input data wrapped in a "body" field for Lambda
 data1 = {"values": [[0.1, 2, 0.1, 3]]}
