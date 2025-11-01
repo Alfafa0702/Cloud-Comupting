@@ -1,0 +1,391 @@
+[2025-11-01 21:35:15,416] zcai-PC-omarchy/INFO/locust.main: Starting Locust 2.42.1
+[2025-11-01 21:35:15,416] zcai-PC-omarchy/INFO/locust.main: Run time limit set to 60 seconds
+[2025-11-01 21:35:15,417] zcai-PC-omarchy/INFO/locust.runners: Ramping to 10 users at a rate of 5.00 per second
+[2025-11-01 21:35:16,420] zcai-PC-omarchy/INFO/locust.runners: All users spawned: {"LambdaTestUser": 10} (10 total users)
+[2025-11-01 21:35:21,161] zcai-PC-omarchy/INFO/root: Response time: 5739.41 ms
+[2025-11-01 21:35:21,161] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,162] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,162] zcai-PC-omarchy/INFO/root: Response time: 5744.17 ms
+[2025-11-01 21:35:21,162] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,163] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,163] zcai-PC-omarchy/INFO/root: Response time: 4743.14 ms
+[2025-11-01 21:35:21,163] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,163] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,168] zcai-PC-omarchy/INFO/root: Response time: 4744.36 ms
+[2025-11-01 21:35:21,168] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,169] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,184] zcai-PC-omarchy/INFO/root: Response time: 4762.84 ms
+[2025-11-01 21:35:21,184] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,184] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,186] zcai-PC-omarchy/INFO/root: Response time: 5765.02 ms
+[2025-11-01 21:35:21,186] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,186] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,210] zcai-PC-omarchy/INFO/root: Response time: 5789.09 ms
+[2025-11-01 21:35:21,211] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,211] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,673] zcai-PC-omarchy/INFO/root: Response time: 5249.55 ms
+[2025-11-01 21:35:21,673] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,673] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,674] zcai-PC-omarchy/INFO/root: Response time: 5251.56 ms
+[2025-11-01 21:35:21,674] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,674] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:21,877] zcai-PC-omarchy/INFO/root: Response time: 6454.86 ms
+[2025-11-01 21:35:21,877] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:21,877] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:24,725] zcai-PC-omarchy/INFO/root: Response time: 272.91 ms
+[2025-11-01 21:35:24,726] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:24,726] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:24,801] zcai-PC-omarchy/INFO/root: Response time: 251.83 ms
+[2025-11-01 21:35:24,801] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:24,801] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:24,867] zcai-PC-omarchy/INFO/root: Response time: 255.07 ms
+[2025-11-01 21:35:24,867] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:24,868] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:25,257] zcai-PC-omarchy/INFO/root: Response time: 272.29 ms
+[2025-11-01 21:35:25,257] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:25,257] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:25,928] zcai-PC-omarchy/INFO/root: Response time: 259.71 ms
+[2025-11-01 21:35:25,928] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:25,928] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:25,957] zcai-PC-omarchy/INFO/root: Response time: 258.20 ms
+[2025-11-01 21:35:25,957] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:25,957] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:26,178] zcai-PC-omarchy/INFO/root: Response time: 263.15 ms
+[2025-11-01 21:35:26,178] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:26,178] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:26,324] zcai-PC-omarchy/INFO/root: Response time: 265.17 ms
+[2025-11-01 21:35:26,324] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:26,324] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:26,329] zcai-PC-omarchy/INFO/root: Response time: 1024.75 ms
+[2025-11-01 21:35:26,330] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:26,330] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:26,588] zcai-PC-omarchy/INFO/root: Response time: 293.14 ms
+[2025-11-01 21:35:26,588] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:26,588] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:28,636] zcai-PC-omarchy/INFO/root: Response time: 316.26 ms
+[2025-11-01 21:35:28,636] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:28,636] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:29,148] zcai-PC-omarchy/INFO/root: Response time: 342.96 ms
+[2025-11-01 21:35:29,148] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:29,148] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:29,165] zcai-PC-omarchy/INFO/root: Response time: 257.65 ms
+[2025-11-01 21:35:29,166] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:29,166] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:29,172] zcai-PC-omarchy/INFO/root: Response time: 266.95 ms
+[2025-11-01 21:35:29,172] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:29,172] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:29,864] zcai-PC-omarchy/INFO/root: Response time: 282.58 ms
+[2025-11-01 21:35:29,864] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:29,865] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:30,172] zcai-PC-omarchy/INFO/root: Response time: 285.50 ms
+[2025-11-01 21:35:30,173] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:30,173] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:30,174] zcai-PC-omarchy/INFO/root: Response time: 260.94 ms
+[2025-11-01 21:35:30,174] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:30,174] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:30,683] zcai-PC-omarchy/INFO/root: Response time: 1051.20 ms
+[2025-11-01 21:35:30,683] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:30,684] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:31,412] zcai-PC-omarchy/INFO/root: Response time: 263.92 ms
+[2025-11-01 21:35:31,412] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:31,413] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:31,439] zcai-PC-omarchy/INFO/root: Response time: 311.08 ms
+[2025-11-01 21:35:31,439] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:31,439] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:32,629] zcai-PC-omarchy/INFO/root: Response time: 324.10 ms
+[2025-11-01 21:35:32,629] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:32,629] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:33,111] zcai-PC-omarchy/INFO/root: Response time: 254.03 ms
+[2025-11-01 21:35:33,111] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:33,111] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:33,180] zcai-PC-omarchy/INFO/root: Response time: 254.99 ms
+[2025-11-01 21:35:33,180] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:33,180] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:33,296] zcai-PC-omarchy/INFO/root: Response time: 261.45 ms
+[2025-11-01 21:35:33,296] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:33,296] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:33,959] zcai-PC-omarchy/INFO/root: Response time: 260.38 ms
+[2025-11-01 21:35:33,959] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:33,959] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:35,030] zcai-PC-omarchy/INFO/root: Response time: 254.71 ms
+[2025-11-01 21:35:35,030] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:35,030] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:35,137] zcai-PC-omarchy/INFO/root: Response time: 259.21 ms
+[2025-11-01 21:35:35,138] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:35,138] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:35,484] zcai-PC-omarchy/INFO/root: Response time: 271.47 ms
+[2025-11-01 21:35:35,485] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:35,485] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:35,700] zcai-PC-omarchy/INFO/root: Response time: 973.00 ms
+[2025-11-01 21:35:35,700] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:35,700] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:36,011] zcai-PC-omarchy/INFO/root: Response time: 264.52 ms
+[2025-11-01 21:35:36,012] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:36,012] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:36,825] zcai-PC-omarchy/INFO/root: Response time: 261.82 ms
+[2025-11-01 21:35:36,825] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:36,826] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:37,031] zcai-PC-omarchy/INFO/root: Response time: 268.91 ms
+[2025-11-01 21:35:37,032] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:37,032] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:37,551] zcai-PC-omarchy/INFO/root: Response time: 255.21 ms
+[2025-11-01 21:35:37,551] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:37,552] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:37,662] zcai-PC-omarchy/INFO/root: Response time: 260.04 ms
+[2025-11-01 21:35:37,662] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:37,663] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:38,647] zcai-PC-omarchy/INFO/root: Response time: 256.45 ms
+[2025-11-01 21:35:38,648] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:38,648] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:39,807] zcai-PC-omarchy/INFO/root: Response time: 1495.45 ms
+[2025-11-01 21:35:39,807] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:39,807] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:39,920] zcai-PC-omarchy/INFO/root: Response time: 256.86 ms
+[2025-11-01 21:35:39,920] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:39,920] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:40,102] zcai-PC-omarchy/INFO/root: Response time: 301.96 ms
+[2025-11-01 21:35:40,102] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:40,102] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:40,140] zcai-PC-omarchy/INFO/root: Response time: 260.96 ms
+[2025-11-01 21:35:40,140] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:40,140] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:40,511] zcai-PC-omarchy/INFO/root: Response time: 268.11 ms
+[2025-11-01 21:35:40,511] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:40,511] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:40,819] zcai-PC-omarchy/INFO/root: Response time: 315.77 ms
+[2025-11-01 21:35:40,819] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:40,819] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:41,126] zcai-PC-omarchy/INFO/root: Response time: 268.50 ms
+[2025-11-01 21:35:41,126] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:41,126] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:41,945] zcai-PC-omarchy/INFO/root: Response time: 312.42 ms
+[2025-11-01 21:35:41,945] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:41,945] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:42,671] zcai-PC-omarchy/INFO/root: Response time: 256.73 ms
+[2025-11-01 21:35:42,671] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:42,671] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:43,542] zcai-PC-omarchy/INFO/root: Response time: 263.47 ms
+[2025-11-01 21:35:43,542] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:43,542] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:43,564] zcai-PC-omarchy/INFO/root: Response time: 269.26 ms
+[2025-11-01 21:35:43,564] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:43,564] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:43,788] zcai-PC-omarchy/INFO/root: Response time: 286.90 ms
+[2025-11-01 21:35:43,788] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:43,788] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:43,871] zcai-PC-omarchy/INFO/root: Response time: 256.60 ms
+[2025-11-01 21:35:43,871] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:43,871] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:44,508] zcai-PC-omarchy/INFO/root: Response time: 257.92 ms
+[2025-11-01 21:35:44,508] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:44,508] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:45,097] zcai-PC-omarchy/INFO/root: Response time: 322.13 ms
+[2025-11-01 21:35:45,097] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:45,097] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:45,163] zcai-PC-omarchy/INFO/root: Response time: 269.60 ms
+[2025-11-01 21:35:45,163] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:45,163] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:45,427] zcai-PC-omarchy/INFO/root: Response time: 336.25 ms
+[2025-11-01 21:35:45,427] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:45,427] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:47,276] zcai-PC-omarchy/INFO/root: Response time: 253.05 ms
+[2025-11-01 21:35:47,276] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:47,276] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:47,543] zcai-PC-omarchy/INFO/root: Response time: 824.23 ms
+[2025-11-01 21:35:47,543] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:47,543] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:47,781] zcai-PC-omarchy/INFO/root: Response time: 327.89 ms
+[2025-11-01 21:35:47,781] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:47,781] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:47,782] zcai-PC-omarchy/INFO/root: Response time: 279.90 ms
+[2025-11-01 21:35:47,783] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:47,783] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:47,808] zcai-PC-omarchy/INFO/root: Response time: 253.81 ms
+[2025-11-01 21:35:47,808] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:47,808] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:48,395] zcai-PC-omarchy/INFO/root: Response time: 285.18 ms
+[2025-11-01 21:35:48,395] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:48,395] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:49,317] zcai-PC-omarchy/INFO/root: Response time: 337.66 ms
+[2025-11-01 21:35:49,317] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:49,318] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:49,974] zcai-PC-omarchy/INFO/root: Response time: 261.07 ms
+[2025-11-01 21:35:49,975] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:49,975] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:50,234] zcai-PC-omarchy/INFO/root: Response time: 310.01 ms
+[2025-11-01 21:35:50,234] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:50,234] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:50,827] zcai-PC-omarchy/INFO/root: Response time: 252.26 ms
+[2025-11-01 21:35:50,827] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:50,827] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:51,068] zcai-PC-omarchy/INFO/root: Response time: 260.95 ms
+[2025-11-01 21:35:51,069] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:51,069] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:51,672] zcai-PC-omarchy/INFO/root: Response time: 1444.80 ms
+[2025-11-01 21:35:51,672] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:51,672] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:52,308] zcai-PC-omarchy/INFO/root: Response time: 260.76 ms
+[2025-11-01 21:35:52,308] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:52,309] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:52,550] zcai-PC-omarchy/INFO/root: Response time: 260.70 ms
+[2025-11-01 21:35:52,550] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:52,550] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:52,799] zcai-PC-omarchy/INFO/root: Response time: 333.79 ms
+[2025-11-01 21:35:52,799] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:52,799] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:53,386] zcai-PC-omarchy/INFO/root: Response time: 831.19 ms
+[2025-11-01 21:35:53,386] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:53,386] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:53,720] zcai-PC-omarchy/INFO/root: Response time: 340.76 ms
+[2025-11-01 21:35:53,720] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:53,720] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:54,334] zcai-PC-omarchy/INFO/root: Response time: 272.48 ms
+[2025-11-01 21:35:54,334] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:54,334] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:54,743] zcai-PC-omarchy/INFO/root: Response time: 280.99 ms
+[2025-11-01 21:35:54,743] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:54,743] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:55,255] zcai-PC-omarchy/INFO/root: Response time: 853.59 ms
+[2025-11-01 21:35:55,255] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:55,255] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:55,823] zcai-PC-omarchy/INFO/root: Response time: 287.87 ms
+[2025-11-01 21:35:55,824] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:55,824] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:56,072] zcai-PC-omarchy/INFO/root: Response time: 255.08 ms
+[2025-11-01 21:35:56,072] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:56,072] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:56,158] zcai-PC-omarchy/INFO/root: Response time: 259.82 ms
+[2025-11-01 21:35:56,158] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:56,158] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:56,381] zcai-PC-omarchy/INFO/root: Response time: 337.33 ms
+[2025-11-01 21:35:56,381] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:56,381] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:57,022] zcai-PC-omarchy/INFO/root: Response time: 259.76 ms
+[2025-11-01 21:35:57,022] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:57,022] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:57,303] zcai-PC-omarchy/INFO/root: Response time: 300.56 ms
+[2025-11-01 21:35:57,303] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:57,303] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:57,304] zcai-PC-omarchy/INFO/root: Response time: 265.92 ms
+[2025-11-01 21:35:57,305] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:57,305] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:58,838] zcai-PC-omarchy/INFO/root: Response time: 885.55 ms
+[2025-11-01 21:35:58,838] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:58,839] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:59,146] zcai-PC-omarchy/INFO/root: Response time: 828.27 ms
+[2025-11-01 21:35:59,146] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:59,146] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:35:59,147] zcai-PC-omarchy/INFO/root: Response time: 281.12 ms
+[2025-11-01 21:35:59,147] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:35:59,147] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:00,586] zcai-PC-omarchy/INFO/root: Response time: 260.21 ms
+[2025-11-01 21:36:00,586] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:00,586] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:00,846] zcai-PC-omarchy/INFO/root: Response time: 258.14 ms
+[2025-11-01 21:36:00,846] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:00,846] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:00,849] zcai-PC-omarchy/INFO/root: Response time: 252.46 ms
+[2025-11-01 21:36:00,849] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:00,849] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:01,391] zcai-PC-omarchy/INFO/root: Response time: 322.09 ms
+[2025-11-01 21:36:01,391] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:01,391] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:01,392] zcai-PC-omarchy/INFO/root: Response time: 285.00 ms
+[2025-11-01 21:36:01,392] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:01,392] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:02,536] zcai-PC-omarchy/INFO/root: Response time: 573.48 ms
+[2025-11-01 21:36:02,536] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:02,536] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:02,546] zcai-PC-omarchy/INFO/root: Response time: 274.70 ms
+[2025-11-01 21:36:02,547] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:02,547] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:03,059] zcai-PC-omarchy/INFO/root: Response time: 260.01 ms
+[2025-11-01 21:36:03,060] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:03,060] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:03,064] zcai-PC-omarchy/INFO/root: Response time: 255.79 ms
+[2025-11-01 21:36:03,065] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:03,065] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:03,548] zcai-PC-omarchy/INFO/root: Response time: 276.24 ms
+[2025-11-01 21:36:03,549] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:03,549] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:04,314] zcai-PC-omarchy/INFO/root: Response time: 259.84 ms
+[2025-11-01 21:36:04,314] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:04,314] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:05,084] zcai-PC-omarchy/INFO/root: Response time: 834.81 ms
+[2025-11-01 21:36:05,085] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:05,085] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:05,085] zcai-PC-omarchy/INFO/root: Response time: 813.47 ms
+[2025-11-01 21:36:05,085] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:05,085] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:06,518] zcai-PC-omarchy/INFO/root: Response time: 290.75 ms
+[2025-11-01 21:36:06,518] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:06,518] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:06,519] zcai-PC-omarchy/INFO/root: Response time: 273.61 ms
+[2025-11-01 21:36:06,519] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:06,520] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:07,132] zcai-PC-omarchy/INFO/root: Response time: 302.48 ms
+[2025-11-01 21:36:07,132] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:07,132] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:07,433] zcai-PC-omarchy/INFO/root: Response time: 270.99 ms
+[2025-11-01 21:36:07,433] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:07,433] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:07,749] zcai-PC-omarchy/INFO/root: Response time: 323.07 ms
+[2025-11-01 21:36:07,750] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:07,750] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:08,053] zcai-PC-omarchy/INFO/root: Response time: 289.64 ms
+[2025-11-01 21:36:08,053] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:08,053] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:08,115] zcai-PC-omarchy/INFO/root: Response time: 256.42 ms
+[2025-11-01 21:36:08,115] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:08,116] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:08,565] zcai-PC-omarchy/INFO/root: Response time: 360.60 ms
+[2025-11-01 21:36:08,565] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:08,565] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:09,183] zcai-PC-omarchy/INFO/root: Response time: 290.38 ms
+[2025-11-01 21:36:09,184] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:09,184] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:10,101] zcai-PC-omarchy/INFO/root: Response time: 279.83 ms
+[2025-11-01 21:36:10,101] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:10,101] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:10,156] zcai-PC-omarchy/INFO/root: Response time: 261.93 ms
+[2025-11-01 21:36:10,156] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:10,156] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:10,506] zcai-PC-omarchy/INFO/root: Response time: 251.58 ms
+[2025-11-01 21:36:10,507] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:10,507] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:10,822] zcai-PC-omarchy/INFO/root: Response time: 255.70 ms
+[2025-11-01 21:36:10,822] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:10,822] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:11,227] zcai-PC-omarchy/INFO/root: Response time: 758.03 ms
+[2025-11-01 21:36:11,228] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:11,228] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:11,582] zcai-PC-omarchy/INFO/root: Response time: 262.37 ms
+[2025-11-01 21:36:11,583] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:11,583] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:11,842] zcai-PC-omarchy/INFO/root: Response time: 290.98 ms
+[2025-11-01 21:36:11,842] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:11,842] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:12,150] zcai-PC-omarchy/INFO/root: Response time: 266.24 ms
+[2025-11-01 21:36:12,150] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:12,150] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:13,070] zcai-PC-omarchy/INFO/root: Response time: 283.29 ms
+[2025-11-01 21:36:13,070] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:13,070] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:14,198] zcai-PC-omarchy/INFO/root: Response time: 332.75 ms
+[2025-11-01 21:36:14,198] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:14,198] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:14,452] zcai-PC-omarchy/INFO/root: Response time: 259.83 ms
+[2025-11-01 21:36:14,452] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:14,452] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:14,692] zcai-PC-omarchy/INFO/root: Response time: 259.17 ms
+[2025-11-01 21:36:14,692] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:14,692] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:15,089] zcai-PC-omarchy/INFO/locust.main: --run-time limit reached, shutting down
+[2025-11-01 21:36:15,135] zcai-PC-omarchy/INFO/root: Response time: 802.79 ms
+[2025-11-01 21:36:15,135] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:15,135] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:15,136] zcai-PC-omarchy/INFO/root: Response time: 327.48 ms
+[2025-11-01 21:36:15,136] zcai-PC-omarchy/INFO/root: Response status code: 200
+[2025-11-01 21:36:15,136] zcai-PC-omarchy/INFO/root: Response text: {"statusCode": 200, "body": "{\"predictions\": [2]}"}
+[2025-11-01 21:36:15,189] zcai-PC-omarchy/INFO/locust.main: writing html report to file: locust_logs/test_locust_report.html
+[2025-11-01 21:36:15,190] zcai-PC-omarchy/INFO/locust.main: Shutting down (exit code 0)

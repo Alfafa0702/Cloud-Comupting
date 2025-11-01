@@ -1,0 +1,18 @@
+experiment,metric,value_ms,notes
+chain,T_A_start,31,TaskStateEntered (A)
+chain,T_A_end,537,TaskSucceeded (A)
+chain,T_B_start,558,TaskStateEntered (B)
+chain,T_B_end,698,TaskSucceeded (B)
+chain,T_C_start,721,TaskStateEntered (C)
+chain,T_C_exit,929,TaskStateExited (C)
+chain,Overhead_AB,21,=558-537
+chain,Overhead_BC,23,=721-698
+chain,Total_Orchestration_Overhead,44,=21+23
+chain,Total_Internal_Processing_Time,898,=929-31
+chain,Overhead_Percentage,4.9,=44/898*100
+parallel,T_parallel_start,32,ParallelStateEntered
+parallel,T_last_task_started,143,Last TaskStarted (P4)
+parallel,ParallelStateExited,242,ParallelStateExited
+parallel,Fan_out_Delay,111,=143-32
+parallel,Total_Parallel_State_Duration,210,=242-32
+parallel,Overhead_Percentage,52.9,=111/210*100
