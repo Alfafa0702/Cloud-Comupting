@@ -3,9 +3,9 @@
 
 ### Deadline: November 9, 2025, 23:59
 
-### Name: Zijin CAI
+### Name: ZHOU Yixin
 
-### Student ID: 224040002
+### Student ID: 224040090
 
 ---
 
@@ -570,31 +570,33 @@ graph TD
     What is the role of a Lambda function in serverless deployment? How does the `lambda_handler` function work to process requests?
     **Answer**: <Your answer goes here>.
 
-    > A Lambda function provides the serverless compute for this project — it hosts the prediction code, runs on-demand, scales automatically, and you only pay for execution time. The `lambda_handler` is the function entry point invoked by AWS: it receives the `event` and `context`, parses the request (e.g., JSON in `event['body']`), extracts the input features, calls the `predict(...)` routine, and returns an HTTP-style response (usually a dict with `statusCode` and a JSON `body`). It should also log key steps and handle errors so you can debug via CloudWatch.
+    > With Lambda Function, there is no need to manage the underlying servers. Developers only need to write code to handle specific tasks, and Lambda will be responsible for starting, running, and scaling the servers. For scenarios such as ML model depolyment, there is no need to focus on server operation and maintenance, which reduces deployment and operation costs. API Gateway can trigger Lambda after receiving client requests, simplifying the construction of distributed architectures.
+    > 
+    > `lambda_handler` is the entry point of a Lambda function. Developers write specific business code within the `lambda_handler` function, complete corresponding processing based on the data in `event`, return results in a specified format, and the results will be organized by API Gateway and fed back to the client.
 
 *   **API Gateway and Lambda Integration** (0.5 point):
     Explain the purpose of API Gateway in this deployment process. How does it route requests to the Lambda function?
     **Answer**: <Your answer goes here>.
-    > API Gateway is the HTTP front door that exposes your Lambda as a REST endpoint. It receives client HTTP requests, maps the method/resource to a configured integration (here Lambda Proxy), and forwards the request payload, headers and stage info to the Lambda. With Lambda Proxy integration, API Gateway passes the raw event to `lambda_handler` and simply returns the handler’s response to the client, so API Gateway handles routing, stages, and auth while Lambda contains the business logic.
+    > The purpose of API Gateway in this deployment process is to act as a "bridge" between clients(Local terminal) and backend Lambda functions. It receives client requests, routes them to the corresponding Lambda function (e.g., sfn-trigger-lambda), and handles request authentication, authorization, and format conversion, simplifying unified request management in distributed architectures.
+    > 
+    > It routes requests to the Lambda function through configured API paths (e.g., /dev/experiment). When a client sends a request to this path, API Gateway forwards the request to the bound Lambda function for execution, and then returns the execution result to the client after organizing it.
 
 ### Analysis of Cold Start Phenomenon
 
 *   **Cold Start Versus Warm Requests** (1 point):
     Provide your analysis comparing the performance of requests during cold starts versus warm requests (based on the line graph and histograms you obtained in `performance_analysis.ipynb`). Discuss the differences in response times and any notable patterns observed during your load testing.
     **Answer**: <Your answer goes here>.
-    > Cold-start requests are dramatically slower and far more variable than warm requests. In our experiments (Locust n=125) the overall median response time was ~270 ms while the p95 was ~5200 ms — the long tail is dominated by cold starts. CloudWatch INIT_REPORTs show init durations ≈ 9996 ms (median) and p95 ≈ 10000 ms, which is an order of magnitude larger than the warm median. Practically this appears in the line graph as a few large spikes at the start of runs (or after idle periods) and in the histograms as a concentrated low-latency peak (warm) plus a long, sparse tail (cold). Warm requests are stable and low-latency; cold starts create high tail latency and occasional timeouts.
+    > Cold start requests have much higher response times than warm requests. The peak response time of cold starts exceeds 2000ms, while most warm requests are within 500ms. From the histograms, cold start response times are more dispersed (concentrated at 1000ms and above), while warm requests are concentrated around 300ms. The p95 and mean of cold starts are also significantly higher than those of warm requests. During load testing, cold starts cause obvious performance fluctuations, while warm requests have stable and low-latency responses.
 
 *   **Implications and Strategies** (0.5 point):
     Discuss the implications of cold starts on serverless applications and how they affect performance. What strategies can be employed to mitigate these effects?
     **Answer**: <Your answer goes here>.
-    > Implications: cold starts increase tail latency, can cause client timeouts, and reduce reliability for latency-sensitive workloads; they also add variability that complicates SLOs. Mitigations (trade-offs noted):
-    >
-    > - Provisioned Concurrency or Lambda SnapStart — eliminate cold starts at extra cost.
-    > - Increase memory (gives more CPU) to shorten init time.
-    > - Move heavy initialization out of the handler (lazy load) or serve the model from a separate long-running service.
-    > - Reduce package/image size and startup work (smaller runtime, lazy imports).
-    > - Use scheduled “warm-up” pings if low-cost tolerance allows (best-effort).
-    > - Choose a mix depending on cost vs latency requirements (e.g., Provisioned Concurrency for strict SLOs; lazy loading + smaller images for cost-sensitive improvements).
+    > Cold starts cause a sudden increase in response time for serverless applications, affecting user experience (e.g., API latency), and the problem is more prominent in high-concurrency or latency-sensitive scenarios (e.g., real-time data processing).
+    > 
+    > Mitigation strategies:
+    > - Warm-up strategy: Send requests regularly to keep function instances active.
+    > - Function optimization: Streamline code and reduce dependencies to lower startup time.
+    > - Choose the appropriate runtime: For example, Node.js starts quickly and is suitable for scenarios sensitive to cold starts.
 
 -----
 
@@ -610,17 +612,17 @@ Fill in the table with data from your CHAIN experiment execution. All times shou
 
 | Metric / Event                    | Value (ms)                | Notes                                                     |
 | --------------------------------- | ------------------------- | --------------------------------------------------------- |
-| `T_A_start` (raw)                 | 31 ms                     | Timestamp of `TaskStateEntered` for A                     |
-| `T_A_end` (raw)                   | 537 ms                    | Timestamp of `TaskSucceeded` for A              |
-| `T_B_start` (raw)                 | 558 ms                    | Timestamp of `TaskStateEntered` for B                     |
-| `T_B_end` (raw)                   | 698 ms                    | Timestamp of `TaskSucceeded` for B              |
-| `T_C_start` (raw)                 | 721 ms                    | Timestamp of `TaskStateEntered` for C                     |                                    |
-| `T_C_exit` (raw)                  | 929 ms                    | Timestamp of `TaskStateExited` for C
-| `Overhead_AB`                     | 21 ms                     | `= 558 - 537`                                           |
-| `Overhead_BC`                     | 23 ms                     | `= 721 - 698`                                           |
-| **Total Orchestration Overhead**  | 44 ms                     | `= 21 + 23`                                            |
-| **Total Internal Processing Time**| 898 ms                    | `= 929 - 31`                                            |
-| **Overhead Percentage (%)**       | 4.9%                      | `= 44 / 898 * 100` |
+| `T_A_start` (raw)                 | 32 ms                     | Timestamp of `TaskStateEntered` for A                     |
+| `T_A_end` (raw)                   | 405 ms                    | Timestamp of `TaskSucceeded` for A              |
+| `T_B_start` (raw)                 | 427 ms                    | Timestamp of `TaskStateEntered` for B                     |
+| `T_B_end` (raw)                   | 579 ms                    | Timestamp of `TaskSucceeded` for B              |
+| `T_C_start` (raw)                 | 602 ms                    | Timestamp of `TaskStateEntered` for C                     |                                    |
+| `T_C_exit` (raw)                  | 771 ms                    | Timestamp of `TaskStateExited` for C
+| `Overhead_AB`                     | 22 ms                     | `= T_B_start - T_A_end`                                           |
+| `Overhead_BC`                     | 24 ms                     | `= T_C_start - T_B_end`                                           |
+| **Total Orchestration Overhead**  | 46 ms                     | `= Overhead_AB + Overhead_BC`                                            |
+| **Total Internal Processing Time**| 739 ms                    | `=T_C_exit - T_A_start`                                            |
+| **Overhead Percentage (%)**       | 6.2%                      | `= (Total Orchestration Overhead / Total Internal Processing Time) * 100%` |
 
 **2. Parallel Experiment Analysis (0.5 point)**
 
@@ -628,12 +630,12 @@ Fill in the table with data from your PARALLEL experiment execution. All times s
 
 | Metric / Event                    | Value (ms)                | Notes                                                     |
 | --------------------------------- | ------------------------- | --------------------------------------------------------- |
-| `T_parallel_start` (raw)          | 32 ms                     | Timestamp of `ParallelStateEntered`                       |
-| `T_last_started` (raw) (last TaskStarted) | 143 ms           | Timestamp of the **last** `TaskStarted` event (P4)       |
-| `ParallelStateExited` (raw)       | 242 ms                    | Timestamp of the `ParallelStateExited` event             |
-| **Fan-out Delay**                 | 111 ms                    | `= 143 - 32`                                  |
-| **Total Parallel State Duration** | 210 ms                    | `= 242 - 32`                                  |
-| **Overhead Percentage (%)**       | 52.9%                     | `= 111 / 210 * 100` |
+| `T_parallel_start` (raw)          | 30 ms                     | Timestamp of `ParallelStateEntered`                       |
+| `T_last_started` (raw) (last TaskStarted) | 86 ms           | Timestamp of the **last** `TaskStarted` event (P4)       |
+| `ParallelStateExited` (raw)       | 263 ms                    | Timestamp of the `ParallelStateExited` event             |
+| **Fan-out Delay**                 | 56 ms                    | `= T_last_started - T_parallel_start`                                  |
+| **Total Parallel State Duration** | 233 ms                    | `= ParallelStateExited - T_parallel_start`                                  |
+| **Overhead Percentage (%)**       | 24.03                     | `= (Fan-out Delay / Total Parallel State Duration) * 100` |
 
 **3. Analysis Questions (1.5 points)**
 
@@ -643,9 +645,7 @@ Based on your data tables, briefly summarize your key findings. What was the typ
 
 **Answer**: <Your answer here>
 
-> The Chain experiment shows very small orchestration delays between sequential tasks: the typical "thinking time" is about 21 ms between A→B and 23 ms between B→C (total orchestration overhead = 44 ms). Compared with the end-to-end internal processing (898 ms), this overhead is small — ~4.9% of the total internal processing time — so the orchestrator’s serial mediation adds only a modest latency for this chain of short probe functions.
-> 
-> The Parallel experiment shows a much larger fan‑out delay: the last task (P4) started at ~143 ms while the Parallel state began at ~32 ms, giving a Fan‑out Delay of 111 ms. The whole Parallel state lasted ~210 ms, so the fan‑out overhead is ~52.9% of the parallel state duration. In short: chain overheads were small (tens of ms), but parallel fan‑out can impose a substantial fraction of total time in this setup
+> In the Chain experiment, the typical "thinking time" (overhead) between sequential tasks is 46ms in total. In the Parallel experiment, the Fan-out Delay is 56ms. The overhead percentage of the Chain is 6.2%, and that of the Parallel is 24.03%, indicating that the Fan-out Delay in Parallel is more significant.
 
 **Connecting to Theory (1 point)**
 
@@ -658,17 +658,12 @@ Based on your experimental data, particularly the **Overhead Percentage (%)** yo
 1.  Explain how your results serve as a practical example of the problem described in the quote. Does your calculated overhead seem "unnecessary" or "significant" compared to the actual time your functions spent doing useful work?
 
     **Answer**: <Your answer here>
-    > Based on our Chain numbers, the measured orchestration overhead is 44 ms while the functions’ internal work took 898 ms in total — so the overhead is about 4.9% of the internal processing time. That shows the orchestrator does add extra latency, but in this specific chain of probe functions the overhead is modest (tens of ms) compared with useful work, so it is not dominant here. However, the Parallel result (111 ms fan‑out delay representing ~52.9% of the parallel-state duration) demonstrates the orchestrator can also impose a very large fraction of total time in other patterns.
+    > The Parallel example shows the problem more starkly: 56 ms fan‑out delay represents ~24% of the parallel-state duration, so orchestration overhead is very large in this case. But for chain experiments, the overhead accounts for only 6.2%, which is modest compared with the useful work.
 
 2.  Why is this overhead problem *especially* bad for "fine-grained, short-running functions" like the ones you used in this experiment?
 
     **Answer**: <Your answer here>
-    > - Fixed-per-transition cost: each orchestration step adds roughly the same control/dispatch latency (tens–hundreds ms). For short functions that only run a few ms, that fixed cost becomes a large percentage of total latency.
-    > - Serial mediation and tail effects: the orchestrator often serially mediates state transitions; those small delays accumulate and amplify tail latency and variability.
-    > - Throughput and efficiency loss: when orchestration overhead approaches or exceeds function work, CPU/time is spent on coordination rather than useful computation, lowering efficiency and increasing cost per useful operation.
-    > - Extra points of failure and complexity: more state transitions mean more opportunity for retries/timeouts, making fine‑grained workflows fragile.
-    > 
-    > The Chain example shows overhead exists but was small for these probes; the Parallel example and the general properties above explain why orchestration becomes a real problem when functions are very fine‑grained and short‑running.
+    > The overhead problem is particularly bad for "fine-grained, short-running functions" like those used in this experiment because these functions spend very little time on useful work, and the orchestration overhead (such as 46ms in the chain experiment and 56ms fan-out delay in the parallel experiment) will be greatly amplified in the total execution time. For example, the overhead percentage is 6.2% in the chain experiment and even reaches 24.03% in the parallel experiment. When the execution time of the function is much shorter than the overhead time, most of the time is wasted on unnecessary orchestration delays, which seriously degrades the overall performance and greatly reduces the efficiency of serverless workflows.
 
 -----
 
